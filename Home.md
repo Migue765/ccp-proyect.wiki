@@ -11,7 +11,7 @@ Este proyecto se planteara la arquitectura para una compañia de reparto de paqu
 | Miguel Gómez                            | [Miguel](https://github.com/Migue765)         |
 
 ## Historias de usuario
-[HUs CPP](https://github.com/users/Migue765/projects/1)
+- [HUs CPP](https://github.com/users/Migue765/projects/1)
 
 ## Modelos de arquitectura
 
